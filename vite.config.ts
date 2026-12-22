@@ -676,12 +676,13 @@ const JS_CHUNK_BUDGET_KB = 450;
 // Route-split CSS chunks (blog, guestbook, arena, simple-editor, …) should
 // stay lean.
 const CSS_ASSET_BUDGET_KB = 100;
-// The global `index-*.css` also carries Tailwind's base + utilities + the
-// `@tailwindcss/typography` `.prose` set (~105 kB minified, shared by every
-// route and not code-splittable) on top of ~21 kB of genuinely-global custom
-// CSS. The ceiling here is to catch a *regression* — a route stylesheet
-// leaking into the global bundle — not to chase the Tailwind floor.
-const INDEX_CSS_BUDGET_KB = 135;
+// The global `index-*.css` also carries Tailwind's base + utilities + theme
+// variables + the `@tailwindcss/typography` `.prose` set (~160 kB minified
+// under Tailwind v4, shared by every route and not code-splittable) on top of
+// ~21 kB of genuinely-global custom CSS. The ceiling here is to catch a
+// *regression* — a route stylesheet leaking into the global bundle — not to
+// chase the Tailwind floor.
+const INDEX_CSS_BUDGET_KB = 190;
 
 function normalizedChunkPath(id: string) {
   return id.replace(/\\/g, "/");
