@@ -60,7 +60,7 @@
     "globals": "^17.15.0",
     "postcss": "^8.5.35",
     "react-router-dom": "^7.18.8",
-    "sass-embedded": "^1.107.0",
+    "sass-embedded": "^2.3.0",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "~5.8.3",
