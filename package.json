@@ -68,7 +68,7 @@
     "vite": "^8.4.5"
   },
   "overrides": {
-    "minimatch": "^11.0.13",
+    "minimatch": "^11.0.31",
     "postcss-selector-parser": "^6.1.5"
   }
 }
